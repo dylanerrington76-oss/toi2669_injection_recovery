@@ -1,0 +1,3 @@
+window,bin_hours,period,depth50_ppm,flag,depth_whitenoise_ppm,ratio,ratio_plot,sde_thr,sigma0_ppm,beta,depth50_ppm_white,ratio_white,excess
+2.0,0.0,5.0,,<min,127.74625725309389,,7.828017990529276,6.025131043979431,263.65423548405187,1.0,,,
+2.0,2.0,5.0,,<min,127.74625725309389,,7.828017990529276,6.0,263.65423548405187,1.1004327178404396,,,
